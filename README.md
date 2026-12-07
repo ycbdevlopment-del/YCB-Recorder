@@ -106,7 +106,7 @@ Before redistributing the bundled FFmpeg binary, verify and satisfy the applicab
 
 **YCB Devlopment**
 
-Website: https://ycblauncher.netlify.app
+Website: https://ycbdev.netlify.app/
 
 **Build. Learn. Do It.**
 
